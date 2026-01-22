@@ -48,6 +48,6 @@ Criar um **modelo de página inicial profissional e responsiva**, ideal para ser
   
 ---
 
-<a href="https://wide-coverage.vercel.app/">Acesse o site aqui</a>   
+<a href="https://wide-coverage-private.vercel.app/">Acesse o site aqui</a>   
 
 
